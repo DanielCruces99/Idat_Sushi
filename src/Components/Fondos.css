@@ -1,0 +1,35 @@
+/*Fondo Inicio*/
+.fondo {
+  position: relative;
+  background-image: url("./assets/fondo_de_pagina.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fondo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.fondo * {
+  position: relative;
+}
+
+/*Fondo Carta*/
+.fondo-carta {
+  background-image: url("./assets/FONDO_DE_CARTA_2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  filter: brightness(0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,295 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+section {
+  background-color: black;
+}
+
+
+
+/*Fondo Inicio*/
+.fondo {
+  background-image: url("./assets/fondo_de_pagina.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  filter: brightness(0.7);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Fondo Carta*/
+.fondo-carta {
+  background-image: url("./assets/FONDO_DE_CARTA_2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  filter: brightness(0.7);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 15px;
+}
+
+.footer-nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #fff;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+.footer-social svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social svg:hover {
+  transform: scale(1.2);
+}
+
+.footer-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.footer-description {
+  max-width: 700px;
+  margin: auto;
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  background: linear-gradient(to right, #1a0a2e, #0a0a0a);
+  padding: 15px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+}
+
+.presentacion-texto {
+  max-width: 500px;
+}
+
+.presentacion-img img {
+  width: 400px;
+}
+
+/* PLATOS */
+
+/* SECCIÓN PLATOS PREMIUM */
+
+.platos {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: black;
+}
+
+.platos h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.platos-desc {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #aaa;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* GRID */
+
+.platos-grid {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-top: 60px;
+}
+
+/* CARD */
+
+.plato {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* IMAGEN */
+
+.plato img {
+  width: 260px;
+  height: 200px;
+  object-fit: cover;
+
+  filter: brightness(0.75);
+  transition: all 0.4s ease;
+}
+
+/* HOVER EFECTO */
+
+.plato:hover img {
+  transform: scale(1.08);
+  filter: brightness(1);
+}
+
+/* TEXTO */
+
+.plato p {
+  margin-top: 15px;
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: white;
+}
+
+/* ANIMACIÓN DE ENTRADA */
+
+.plato {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.plato:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.plato:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.plato:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* SECCIÓN SABORES */
+
+.sabores {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 20px;
+  background-color: black;
+  flex-wrap: wrap;
+}
+
+.sabores-img img {
+  width: 380px;
+  height: auto;
+}
+
+/* CONTENEDOR TEXTO */
+
+.sabores-texto {
+  max-width: 480px;
+  text-align: left; /* CLAVE para que coincida con la referencia */
+}
+
+/* TÍTULO */
+
+.sabores-texto h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* DESCRIPCIÓN */
+
+.sabores-texto p {
+  font-size: 16px;
+  color: #aaa;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* BOTÓN */
+
+.sabores-texto .btn {
+  align-self: flex-start;
+}
+
+/* BOTÓN */
+
+.btn {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}

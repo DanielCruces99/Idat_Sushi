@@ -1,0 +1,69 @@
+.platos {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: black;
+}
+
+.platos h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.platos-desc {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.platos-grid {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-top: 60px;
+}
+
+.plato {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.plato img {
+  width: 260px;
+  height: 200px;
+  object-fit: cover;
+  filter: brightness(0.75);
+  transition: all 0.4s ease;
+}
+
+.plato:hover img {
+  transform: scale(1.08);
+  filter: brightness(1);
+}
+
+.plato p {
+  margin-top: 15px;
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: white;
+}
+
+.plato:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.plato:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.plato:nth-child(3) {
+  animation-delay: 0.6s;
+}

@@ -1,0 +1,16 @@
+.presentacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+}
+
+.presentacion-texto {
+  max-width: 500px;
+}
+
+.presentacion-img img {
+  width: 400px;
+}

@@ -1,0 +1,65 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+section {
+  background-color: black;
+}
+
+.btn {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .presentacion {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .presentacion-img img {
+    width: 90%;
+  }
+
+  .sabores {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sabores-img img {
+    width: 90%;
+  }
+
+  .platos-grid {
+    gap: 25px;
+  }
+}

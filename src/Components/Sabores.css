@@ -1,0 +1,37 @@
+.sabores {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 20px;
+  background-color: black;
+  flex-wrap: wrap;
+}
+
+.sabores-img img {
+  width: 380px;
+  height: auto;
+}
+
+.sabores-texto {
+  max-width: 480px;
+  text-align: left;
+}
+
+.sabores-texto h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.sabores-texto p {
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.sabores-texto .btn {
+  align-self: flex-start;
+}

@@ -1,0 +1,104 @@
+/* CONTENEDOR PRINCIPAL */
+.carta-container {
+  position: relative;
+  width: 100%;
+  /* Eliminamos flex-direction: column si vas a usar absolute, 
+     para evitar conflictos de altura */
+  min-height: 100vh; 
+  display: block; 
+}
+
+/* CAPA DE FONDOS (DETRÁS) */
+.fondos {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  height: 100%; /* Importante para que cubra todo el trayecto */
+  z-index: 1;
+  overflow: hidden;
+}
+
+.fondos img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* CAPA DEL CONTENIDO (DELANTE) */
+.menu {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  margin: 40px auto; /* Añadido margen superior/inferior */
+  padding: 60px 30px;
+  color: white;
+  text-align: center;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  
+  /* Efecto de cristal esmerilado */
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 10px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px); /* Soporte para Safari */
+}
+
+/* TÍTULOS Y SECCIONES */
+.menu h1 {
+  margin-top: 20px;
+  font-size: 32px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.seccion {
+  font-size: 34px;
+  letter-spacing: 3px;
+  margin: 60px 0 30px 0;
+  /* border-bottom: 1px solid rgba(255,255,255,0.2); */
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* GRID DE PLATOS */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px 60px;
+}
+
+.plato{
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  padding-bottom: 15px;
+}
+
+.plato h3 {
+  font-size: 19px;
+  margin: 0;
+  font-weight: 500;
+  color: #f1f1f1;
+}
+
+.plato p {
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: 1fr; /* Una sola columna en móviles */
+    gap: 30px;
+  }
+  
+  .menu {
+    margin: 20px;
+    padding: 40px 20px;
+  }
+  
+  .seccion {
+    font-size: 26px;
+  }
+}

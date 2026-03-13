@@ -1,0 +1,92 @@
+.footer-container{
+  max-width:1200px;
+  margin:auto;
+}
+
+.footer-title::after{
+  content:"";
+  display:block;
+  width:80px;
+  height:2px;
+  background:white;
+  margin:15px auto;
+}
+
+.footer-social a {
+  color: white;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #cccccc;
+}
+
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  padding: 14px 0;
+  width: 99vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+.footer-nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #fff;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+.footer-social svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social svg:hover {
+  transform: scale(1.2);
+}
+
+.footer-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.footer-description {
+  max-width: 700px;
+  margin: auto;
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  background: linear-gradient(to right, #1a0a2e, #0a0a0a);
+  padding: 15px;
+  font-size: 13px;
+  color: #aaa;
+}
