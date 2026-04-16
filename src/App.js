@@ -18,6 +18,7 @@ import { Clientes } from './Components/Clientes';
 import { Reportes } from './Components/Reportes';
 import { ReservasProvider } from './Components/ReservasContext';
 import { Restaurante } from './Components/Restaurante';
+import { Valores } from './Components/Valores';
 
 function Layout() {
   const location = useLocation();
@@ -41,6 +42,7 @@ function Layout() {
         <Route path="/restaurante"      element={<Restaurante />} />
         <Route path="/admin/clientes"   element={<Clientes />} />
         <Route path="/admin/reportes"   element={<Reportes />} />
+        <Route path="/valores"   element={<Valores />} />
       </Routes>
       {!esPanel && <Footer />}
     </>
